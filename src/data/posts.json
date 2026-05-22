@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "React Basics", "category": "React" },
+  { "id": 2, "title": "JavaScript Tips", "category": "JS" },
+  { "id": 3, "title": "Frontend Design", "category": "UI" },
+  { "id": 4, "title": "Node.js Intro", "category": "Backend" }
+]
